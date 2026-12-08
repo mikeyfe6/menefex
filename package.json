@@ -29,7 +29,7 @@
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@sendgrid/mail": "^8.1.6",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "gatsby": "^5.16.1",
     "gatsby-adapter-netlify": "^1.4.0",
     "gatsby-plugin-canonical-urls": "^5.16.0",
@@ -49,33 +49,33 @@
     "gatsby-source-filesystem": "^5.16.0",
     "gatsby-transformer-sharp": "^5.16.0",
     "google-map-react": "^2.2.5",
-    "i18next": "^26.7.1",
-    "i18next-browser-languagedetector": "^8.3.0",
-    "i18next-http-backend": "^4.0.9",
-    "puppeteer": "^25.16.0",
+    "i18next": "^27.2.11",
+    "i18next-browser-languagedetector": "^8.3.1",
+    "i18next-http-backend": "^4.1.2",
+    "puppeteer": "^26.0.0",
     "react": "19",
     "react-cookie-consent": "^10.0.2",
     "react-dom": "19",
-    "react-i18next": "^17.1.11",
-    "sass": "^1.107.1",
-    "sharp": "0.35.5",
-    "swiper": "^14.4.0"
+    "react-i18next": "^18.0.3",
+    "sass": "^1.109.0",
+    "sharp": "0.32.6",
+    "swiper": "^14.5.0"
   },
   "resolutions": {
     "immutable": "^5.1.9"
   },
   "devDependencies": {
     "@babel/core": "^8",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "postcss": "^8",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-prettier-scss": "^1.0.0",
-    "stylelint-config-standard-scss": "^17.0.0"
+    "stylelint-config-standard-scss": "^18.0.0"
   },
   "homepage": "https://menefex.nl",
   "keywords": [
@@ -88,7 +88,7 @@
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
   },
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "browserslist": [
     "last 2 Chrome versions",
     "last 2 Firefox versions",

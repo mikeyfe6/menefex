@@ -1,7 +1,7 @@
 [build.environment]
-NODE_VERSION = "26.13.0" # - latest NODE version
-NPM_VERSION = "12.2.1"   # - latest NPM version
-YARN_VERSION = "4.18.1"  # - latest YARN version
+NODE_VERSION = "26.14.0" # - latest NODE version
+NPM_VERSION = "12.2.3"   # - latest NPM version
+YARN_VERSION = "4.19.0"  # - latest YARN version
 COREPACK_ENABLE = "1"
 
 [dev]
